@@ -5,7 +5,7 @@ metadata:
   homepage: https://flowdream.ai
 ---
 
-# 流梦小说创作工坊 FlowDream Novel Studio
+# 流梦 AI 小说创作助手 FlowDream AI Novel Writer
 
 一套可移植的长篇小说/网络文学创作方法论：建立故事圣经、设计"锚点式"大纲、逐章生成时套用经过验证的节奏与伏笔检查清单，并在续写前重新读取上下文防止人设与剧情漂移。
 

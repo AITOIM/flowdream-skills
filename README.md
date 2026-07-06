@@ -8,7 +8,7 @@ Compatible with **Claude Code**, **Cursor**, and **OpenClaw**.
 
 | Skill | Description |
 |-------|-------------|
-| [`novel-writing/`](./novel-writing) | Story bible, anchor-based outlining, foreshadow tracking, per-chapter craft checklist, writer's-block recovery, prose polishing (de-"AI flavor"), and a quality-review rubric. |
+| [`novel-writing/`](./novel-writing) | **流梦 AI 小说创作助手 FlowDream AI Novel Writer** — Story bible, anchor-based outlining, foreshadow tracking, per-chapter craft checklist, writer's-block recovery, prose polishing (de-"AI flavor"), and a quality-review rubric. |
 
 ## Installation
 
